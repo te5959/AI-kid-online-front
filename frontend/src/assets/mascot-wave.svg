@@ -1,0 +1,8 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mascot">
+  <circle cx="60" cy="60" r="54" fill="#3B93FF" opacity="0.15" />
+  <circle cx="60" cy="60" r="42" fill="#3B93FF" />
+  <circle cx="45" cy="52" r="6" fill="#fff" />
+  <circle cx="75" cy="52" r="6" fill="#fff" />
+  <path d="M42 72c6 8 14 12 18 12s12-4 18-12" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" />
+  <path d="M20 38c6 6 10 10 18 10" stroke="#ffbe20" stroke-width="6" stroke-linecap="round" fill="none" />
+</svg>
